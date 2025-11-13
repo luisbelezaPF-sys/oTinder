@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useRouter } from "next/navigation";
 import { 
   Heart, 
   MessageCircle, 
@@ -20,7 +21,8 @@ import {
   Sparkles,
   ArrowRight,
   Menu,
-  X
+  X,
+  LogIn
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -29,6 +31,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 
 export default function Home() {
+  const router = useRouter();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [formData, setFormData] = useState({
     name: "",
@@ -94,6 +97,14 @@ export default function Home() {
               <Button onClick={() => scrollToSection("contact")} className="bg-gradient-to-r from-pink-600 to-red-600 hover:from-pink-700 hover:to-red-700">
                 Contato
               </Button>
+              <Button 
+                onClick={() => router.push("/login")}
+                variant="outline"
+                className="border-pink-600 text-pink-600 hover:bg-pink-50"
+              >
+                <LogIn className="w-4 h-4 mr-2" />
+                Área do Assinante
+              </Button>
             </div>
 
             {/* Mobile Menu Button */}
@@ -125,6 +136,13 @@ export default function Home() {
               </button>
               <button onClick={() => scrollToSection("contact")} className="block w-full text-left px-4 py-2 bg-gradient-to-r from-pink-600 to-red-600 text-white rounded-lg">
                 Contato
+              </button>
+              <button 
+                onClick={() => router.push("/login")}
+                className="block w-full text-left px-4 py-2 border-2 border-pink-600 text-pink-600 rounded-lg"
+              >
+                <LogIn className="w-4 h-4 inline mr-2" />
+                Área do Assinante
               </button>
             </div>
           )}
