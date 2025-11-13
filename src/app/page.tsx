@@ -314,7 +314,7 @@ export default function Home() {
                   </p>
                   <ol className="text-sm text-gray-700 space-y-1 list-decimal list-inside">
                     <li>Escolha seu pacote abaixo e clique no botão</li>
-                    <li>Você será redirecionado para o WhatsApp (37) 99836-7198</li>
+                    <li>Você será redirecionado para o WhatsApp</li>
                     <li>Informe o pacote escolhido e realize o pagamento</li>
                     <li>Comece imediatamente a criar seu perfil matador com suporte total</li>
                   </ol>
@@ -643,14 +643,7 @@ export default function Home() {
                     </div>
                     <div>
                       <div className="font-medium text-gray-900">WhatsApp</div>
-                      <a 
-                        href="https://wa.me/5537998367198" 
-                        target="_blank" 
-                        rel="noopener noreferrer"
-                        className="text-pink-600 hover:text-pink-700 transition-colors"
-                      >
-                        (37) 99836-7198
-                      </a>
+                      <div className="text-gray-600">Disponível para contato</div>
                     </div>
                   </div>
                   <div className="flex items-center gap-4">
